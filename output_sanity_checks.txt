@@ -1,0 +1,10 @@
+1. Ito/whitening identity: max rel. error 1.51e-14
+2. block inequality violations: 0
+3. layer-cake violations: 0
+4. two-level Jensen violations: 0
+5. framework with c_k<=8 only: L <= 1.16277  (Klartag-Lehec Remark 3: about 1.163)
+6. t=0.05: total mass 1.000000, chain lower bound -0.18809 <= S(X) = 1 : True
+6. t=0.16: total mass 1.000000, chain lower bound 0.22627 <= S(X) = 1 : True
+6. t=0.50: total mass 1.000000, chain lower bound 0.51329 <= S(X) = 1 : True
+6. t=1.00: total mass 1.000000, chain lower bound 0.63760 <= S(X) = 1 : True
+6. t=2.00: total mass 1.000000, chain lower bound 0.73251 <= S(X) = 1 : True

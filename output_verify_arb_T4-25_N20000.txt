@@ -1,0 +1,10 @@
+T = 4/25, N = 20000
+G(T) upper           = 0.3802806607
+Xi on last step      = 0.9983688408
+max Xi (Xi*)         = 0.9983688408
+D(T) for Xi path     = 0.0572185153
+monotonicity: 1/(1+T+Dmax) = 0.789690 > Xi*c*T/(1+T) = 0.527574 : True
+I upper              = 0.497403771085
+L bound (ball)       = [0.99476969567737610898 +/- 1.80e-21]
+CERTIFIED: C_20b <= 0.9947696957   (< 1: True)
+ALL CHECKS PASSED

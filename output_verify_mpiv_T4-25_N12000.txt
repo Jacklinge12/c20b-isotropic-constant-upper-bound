@@ -1,0 +1,8 @@
+T = 4/25, N = 12000
+G(T) upper              = 0.3802826844
+max Xi                  = 0.9983708727
+min monotonicity margin = 0.653710  (must be > 0)
+I upper                 = 0.497407071720
+L interval              = [0.994772979054, 0.994772979054]
+CERTIFIED: C_20b <= 0.9947729791   (< 1: True)
+ALL CHECKS PASSED
